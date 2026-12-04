@@ -36,9 +36,3 @@
     "layout/archive",
     "layout/sidebar"
 ;
-
-/* Uniform pale blue backgrounds in light mode; preserve the dark theme. */
-html:not([data-theme="dark"]) {
-  --global-bg-color: #EFF5FB;
-  --global-footer-bg-color: #EFF5FB;
-}

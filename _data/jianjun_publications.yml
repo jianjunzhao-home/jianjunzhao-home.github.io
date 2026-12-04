@@ -302,15 +302,15 @@
   date_precision: month
   sort_key: 2025-01-01-9974
 - section: quantum
-  year: 2024
-  title: A Coverage-Guided Testing Framework for Quantum Neural Networks
+  year: 2026
+  title: Assessing Measurement-Probability-Targeted Coverage Criteria for Quantum Neural Networks
   authors: Minqi Shao and Jianjun Zhao
-  venue: arXiv:2411.02450 (2024)
-  type: arxiv
-  url: https://arxiv.org/abs/2411.02450
-  sort_date: '2024-11-01'
+  venue: 33rd Asia-Pacific Software Engineering Conference (APSEC 2026), to appear
+  type: published
+  url: https://conf.researchr.org/track/apsec-2026/apsec-2026-technical-track
+  sort_date: '2026-12-01'
   date_precision: month
-  sort_key: 2024-11-01-9971
+  sort_key: 2026-12-01-9999
 - section: quantum
   year: 2024
   title: 'Testing Multi-Subroutine Quantum Programs: From Unit Testing to Integration Testing'
@@ -1147,3 +1147,14 @@
   sort_date: '1997-09-01'
   date_precision: month
   sort_key: 1997-09-01-9891
+
+- section: quantum
+  year: 2026
+  title: Structure-Aware Quantum Circuit Equivalence Checking via Sparse Pauli Propagation
+  authors: Shangzhou Xia, Junjie Luo, Qichen Wang, Yasunari Suzuki, and Jianjun Zhao
+  venue: arXiv:2611.15080 (2026)
+  url: https://arxiv.org/abs/2611.15080
+  type: arxiv
+  sort_date: '2026-11-01'
+  date_precision: month
+  sort_key: 2026-11-01-9999
