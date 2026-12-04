@@ -8,7 +8,7 @@ author_profile: true
 
 My main research area is [quantum software engineering](https://arxiv.org/abs/2007.07047). I study methods for developing and assessing quantum software, with work on program analysis, testing, debugging, specification, and verification. I am also interested in quantum software design and architecture, and in how to define and measure quantum software quality. Beyond individual techniques, I am interested in developing a systematic engineering foundation for quantum software, taking into account both established software engineering principles and the unique characteristics of quantum computing.
 
-I work with Ph.D. students Xiaoyu Guo, Tiancheng Jin, Qiming Li, Xiyuan Li, Minqi Shao, Qichen Wang, Shangzhou Xia, and Zicen Zhao on quantum software engineering. My former Ph.D. students in this area include [Junjie Luo](https://riken-qcsd.github.io/en/member/jluo/), [Xiongfei Wu](https://x1on9f31.github.io/), [Jiaming Ye](https://www.j1am1n9.com/), and Pengzhan Zhao.
+In this area, I work with my current Ph.D. students Xiaoyu Guo, Tiancheng Jin, Qiming Li, Xiyuan Li, Minqi Shao, Qichen Wang, Shangzhou Xia, and Zicen Zhao, as well as my former Ph.D. students [Junjie Luo](https://riken-qcsd.github.io/en/member/jluo/), [Xiongfei Wu](https://x1on9f31.github.io/), [Jiaming Ye](https://www.j1am1n9.com/), and Pengzhan Zhao.
 
 ## Quality Assurance for AI Systems
 
