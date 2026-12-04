@@ -1158,3 +1158,23 @@
   sort_date: '2026-11-01'
   date_precision: month
   sort_key: 2026-11-01-9999
+- section: quantum
+  year: 2026
+  title: 'Q-AssertBench: Benchmarking Large Language Models on Assertion Generation in Quantum Programs'
+  authors: Qiming Li and Jianjun Zhao
+  venue: IEEE International Conference on Quantum Computing and Engineering (QCE 2026), 593–603
+  url: https://doi.org/10.1109/QCE68830.2026.00070
+  type: published
+  sort_date: '2026-09-01'
+  date_precision: month
+  sort_key: 2026-09-01-9998
+- section: quantum
+  year: 2026
+  title: Abstraction-Driven State-Space Reduction for Quantum Model Checking
+  authors: Qiming Li, Shangzhou Xia, and Jianjun Zhao
+  venue: IEEE International Conference on Quantum Computing and Engineering (QCE 2026), 1092–1102
+  url: https://doi.org/10.1109/QCE68830.2026.00115
+  type: published
+  sort_date: '2026-09-01'
+  date_precision: month
+  sort_key: 2026-09-01-9997
