@@ -36,3 +36,8 @@
     "layout/archive",
     "layout/sidebar"
 ;
+
+/* Display the profile photo with straight corners. */
+.author__avatar img {
+  border-radius: 0;
+}
