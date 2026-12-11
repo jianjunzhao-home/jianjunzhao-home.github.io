@@ -41,3 +41,53 @@
 .author__avatar img {
   border-radius: 0;
 }
+
+/* Compact typography across all content pages. */
+#main {
+  margin-top: 1.25em;
+}
+
+.page,
+.archive {
+  font-size: 15px;
+  line-height: 1.45;
+
+  @include breakpoint($medium) {
+    font-size: 16px;
+  }
+
+  .page__title {
+    font-size: 1.4em;
+    line-height: 1.2;
+    margin: 0 0 0.65em;
+  }
+
+  h2 {
+    font-size: 1.2em;
+    line-height: 1.25;
+    margin: 1.4em 0 0.45em;
+    padding-bottom: 0.3em;
+  }
+
+  h3 {
+    font-size: 1.05em;
+    margin: 1.15em 0 0.4em;
+  }
+
+  p {
+    margin: 0 0 0.85em;
+  }
+
+  ul, ol, dl {
+    margin-top: 0.4em;
+    margin-bottom: 0.85em;
+  }
+
+  li {
+    margin-bottom: 0.25em;
+  }
+
+  .publication-entry {
+    margin: 0 0 0.85em;
+  }
+}
