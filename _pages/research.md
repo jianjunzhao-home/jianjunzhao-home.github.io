@@ -14,10 +14,10 @@ In this area, I work with my current Ph.D. students Xiaoyu Guo, Tiancheng Jin, Q
 
 I also work on quality assurance for AI systems. Much of this research concerns testing, robustness evaluation, verification, debugging, and repair of deep learning systems and AI-enabled cyber-physical systems.
 
-In this area, I work with my current Ph.D. students Jianlang Chen, Kaixiang Dong, Kota Fukuda, Lejin Li, Henjie Liu, Jianhong Wang, Minggu Wang, Wei Wu, Haoyu Zhang, and Lulu Zhu, as well as my former Ph.D. students Ziyi Cheng, [Zeming Dong](https://zemingd.github.io/), Yang Hou, [Zhuo Li](https://lizhuo-1994.github.io/), [Deyun Lyu](https://lyudeyun.github.io/), Hua Qi, Jiyuan Sun, and [Xiongfei Wu](https://x1on9f31.github.io/).
+In this area, I work with my current Ph.D. students Jianlang Chen, Kaixiang Dong, Kota Fukuda, Lejin Li, Henjie Liu, Jianhong Wang, [Minggu Wang](https://minggu.wang/), Wei Wu, Haoyu Zhang, and Lulu Zhu, as well as my former Ph.D. students Ziyi Cheng, [Zeming Dong](https://zemingd.github.io/), Yang Hou, [Zhuo Li](https://lizhuo-1994.github.io/), [Deyun Lyu](https://lyudeyun.github.io/), Hua Qi, Jiyuan Sun, and [Xiongfei Wu](https://x1on9f31.github.io/).
 
 ## Software Engineering and Programming Languages
 
 My earlier research covered program dependence analysis, program slicing, software testing, and aspect-oriented software development. I continue to draw on this background in my research on quantum software and AI systems.
 
-My former Ph.D. students at Shanghai Jiao Tong University include Xi Chang, Xiao Cheng, Anil K. Karna, Ziyi Lin, Qiang Sun, and Cheng Zhang.
+In this area, my former Ph.D. students at Shanghai Jiao Tong University include Xi Chang, Xiao Cheng, Anil K. Karna, Ziyi Lin, Qiang Sun, and Cheng Zhang.
