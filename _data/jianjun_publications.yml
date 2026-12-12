@@ -307,7 +307,7 @@
   authors: Minqi Shao and Jianjun Zhao
   venue: 33rd Asia-Pacific Software Engineering Conference (APSEC 2026), to appear
   type: published
-  url: https://conf.researchr.org/track/apsec-2026/apsec-2026-technical-track
+  url: ''
   sort_date: '2026-12-01'
   date_precision: month
   sort_key: 2026-12-01-9999
@@ -1163,7 +1163,7 @@
   title: 'Q-AssertBench: Benchmarking Large Language Models on Assertion Generation in Quantum Programs'
   authors: Qiming Li and Jianjun Zhao
   venue: IEEE International Conference on Quantum Computing and Engineering (QCE 2026), 593–603
-  url: https://doi.org/10.1109/QCE68830.2026.00070
+  url: ''
   type: published
   sort_date: '2026-09-01'
   date_precision: month
@@ -1173,7 +1173,7 @@
   title: Abstraction-Driven State-Space Reduction for Quantum Model Checking
   authors: Qiming Li, Shangzhou Xia, and Jianjun Zhao
   venue: IEEE International Conference on Quantum Computing and Engineering (QCE 2026), 1092–1102
-  url: https://doi.org/10.1109/QCE68830.2026.00115
+  url: ''
   type: published
   sort_date: '2026-09-01'
   date_precision: month
