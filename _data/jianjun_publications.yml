@@ -308,7 +308,6 @@
   venue: 33rd Asia-Pacific Software Engineering Conference (APSEC 2026), 79–89
   type: published
   url: ''
-  note: 'DOI: 10.1109/APSEC72245.2026.00019'
   sort_date: '2026-12-01'
   date_precision: month
   sort_key: 2026-12-01-9999
@@ -1165,7 +1164,6 @@
   authors: Qiming Li and Jianjun Zhao
   venue: IEEE International Conference on Quantum Computing and Engineering (QCE 2026), 593–603
   url: ''
-  note: 'DOI: 10.1109/QCE68830.2026.00070'
   type: published
   sort_date: '2026-09-01'
   date_precision: month
@@ -1176,7 +1174,6 @@
   authors: Qiming Li, Shangzhou Xia, and Jianjun Zhao
   venue: IEEE International Conference on Quantum Computing and Engineering (QCE 2026), 1092–1102
   url: ''
-  note: 'DOI: 10.1109/QCE68830.2026.00115'
   type: published
   sort_date: '2026-09-01'
   date_precision: month
